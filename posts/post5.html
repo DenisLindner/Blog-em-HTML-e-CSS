@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain-Driven Design (DDD)</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header id="navbar">
+        <nav>
+            <div id="logo-menu">
+                <a href="/" id="simbol">&lt;/&gt;</a>
+                <a href="/" id="text">Blog do Denis</a>
+            </div>
+            <ul id="menu-desktop">
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre/">Sobre</a></li>
+                <li><a href="/contato/">Contato</a></li>
+            </ul>
+            <i class="fa-solid fa-bars fa-2x" id="menu-mobile"></i>
+        </nav>
+    </header>
+
+    <main class="container">
+        <header id="header-post">
+            <h1>Domain-Driven Design (DDD): Construindo Software a Partir do Domínio do Negócio</h1>
+            <p>Denis Lindner</p>
+            <time datetime="2025/12/25" id="date-desktop">25 de Dezembro de 2025</time>
+            <time datetime="2025/12/25" id="date-mobile">25/12/2025</time>
+        </header>
+
+        <section class="post-content">
+            <div>
+                <p>Domain-Driven Design, conhecido como DDD, é uma abordagem de desenvolvimento de software focada em modelar sistemas complexos a partir do domínio do negócio. Diferente de metodologias que priorizam apenas aspectos técnicos ou estruturais, o DDD propõe que o centro do desenvolvimento seja o entendimento profundo das regras, processos e linguagem utilizados pela área de negócio. Em vez de começar pela tecnologia, começa-se pelo problema real que o sistema precisa resolver.</p>
+            </div>
+    
+            <div>
+                <p>O conceito foi formalizado por Eric Evans no início dos anos 2000, mas ganhou força significativa com a popularização de arquiteturas mais complexas, como microsserviços e sistemas distribuídos. À medida que as aplicações cresceram em escopo e responsabilidade, tornou-se evidente que organizar código apenas por camadas técnicas — como controllers, services e repositories — não era suficiente para manter clareza e coerência em sistemas de grande porte. O DDD surge justamente para enfrentar esse desafio estrutural.</p>
+            </div>
+    
+            <div>
+                <p>No centro do DDD está o conceito de domínio. O domínio representa o conjunto de regras de negócio que a aplicação precisa atender. Não se trata de banco de dados, frameworks ou infraestrutura, mas sim de conceitos como pedido, pagamento, cliente, contrato, faturamento e autorização, dependendo do contexto do sistema. A proposta é que o código reflita esses conceitos de maneira explícita, utilizando uma linguagem ubíqua, isto é, um vocabulário compartilhado entre desenvolvedores e especialistas do negócio.</p>
+            </div>
+    
+            <div>
+                <p>A linguagem ubíqua é um dos pilares do DDD. Ela busca eliminar ambiguidades e reduzir a distância entre o que o negócio fala e o que o código representa. Se o setor financeiro utiliza o termo “fatura”, o código também deve usar “fatura”, e não um nome genérico como “registroFinanceiro”. Essa consistência reduz erros conceituais e facilita a comunicação entre times técnicos e não técnicos. Com o tempo, o próprio código passa a se tornar uma representação fiel do modelo de negócio.</p>
+            </div>
+    
+            <div>
+                <p>Outro conceito fundamental no DDD é o de Entidades e Objetos de Valor. Entidades são objetos que possuem identidade própria e ciclo de vida contínuo, mesmo que seus atributos mudem ao longo do tempo. Um cliente, por exemplo, continua sendo o mesmo cliente mesmo que seu endereço seja alterado. Já Objetos de Valor não possuem identidade própria; são definidos exclusivamente por seus atributos. Um endereço pode ser considerado um objeto de valor, pois dois endereços com as mesmas informações são essencialmente equivalentes. Essa distinção ajuda a organizar o modelo de domínio de forma mais clara e precisa.</p>
+            </div>
+    
+            <div>
+                <p>O DDD também introduz o conceito de Agregados, que são conjuntos de objetos relacionados tratados como uma unidade de consistência. Dentro de um agregado, existe uma raiz, chamada de Aggregate Root, responsável por garantir que as regras de negócio sejam respeitadas. Esse padrão é particularmente importante em sistemas distribuídos, pois define limites claros de responsabilidade e ajuda a manter integridade de dados.</p>
+            </div>
+    
+            <div>
+                <p>À medida que o sistema cresce, surge a necessidade de dividir o domínio em partes menores e mais gerenciáveis. É nesse contexto que entram os Bounded Contexts. Um Bounded Context define um limite claro dentro do qual determinado modelo é válido. O mesmo termo pode ter significados diferentes em contextos distintos. Por exemplo, o conceito de “pedido” pode ter uma representação no contexto de vendas e outra no contexto de logística. Separar esses contextos evita conflitos conceituais e reduz acoplamento excessivo.</p>
+            </div>
+    
+            <div>
+                <p>Do ponto de vista arquitetural, o DDD frequentemente se associa a padrões como Arquitetura Limpa ou Hexagonal. Embora não sejam a mesma coisa, essas abordagens compartilham a ideia de proteger o núcleo de negócio de dependências externas. O domínio deve ser independente de frameworks, bancos de dados ou interfaces de usuário. Essa separação permite maior testabilidade, flexibilidade tecnológica e longevidade do sistema.</p>
+            </div>
+    
+            <div>
+                <p>No entanto, é importante compreender que DDD não é apenas uma estrutura de pastas ou um conjunto de anotações. Implementar DDD exige mudança de mentalidade. Exige colaboração constante com especialistas do negócio, modelagem iterativa e disposição para refatorar continuamente o código à medida que o entendimento do domínio evolui. Sem esse alinhamento, o DDD pode se transformar apenas em complexidade adicional, sem entregar seus reais benefícios.</p>
+            </div>
+    
+            <div>
+                <p>Outro ponto relevante é que DDD não é obrigatório para todo tipo de projeto. Sistemas simples, com regras de negócio limitadas, podem não se beneficiar de toda a formalidade do padrão. Em contrapartida, aplicações com alta complexidade, múltiplas integrações e regras críticas tendem a ganhar clareza e organização quando estruturadas com base em domínio. A decisão de adotar DDD deve considerar o nível de complexidade do problema e a maturidade da equipe.</p>
+            </div>
+    
+            <div>
+                <p>No cenário atual, onde sistemas são cada vez mais distribuídos e orientados a serviços, o DDD oferece uma base conceitual sólida para dividir responsabilidades e manter coesão interna. Ele ajuda a evitar o crescimento descontrolado de código procedural e incentiva a criação de modelos ricos, que encapsulam comportamento e regras, em vez de apenas armazenar dados.</p>
+            </div>
+    
+            <div>
+                <p>Em termos profissionais, compreender DDD é um diferencial importante para desenvolvedores backend e arquitetos de software. Não se trata apenas de saber aplicar padrões técnicos, mas de pensar o sistema a partir do negócio que ele representa. O foco deixa de ser apenas a implementação e passa a ser a representação correta da realidade que o software precisa modelar.</p>
+            </div>
+    
+            <div>
+                <p>Domain-Driven Design é, acima de tudo, uma abordagem estratégica. Ele convida o desenvolvedor a sair do nível puramente técnico e mergulhar na essência do problema. Quando aplicado corretamente, transforma o código em uma extensão clara e estruturada do negócio, tornando sistemas complexos mais compreensíveis, evolutivos e alinhados com seus objetivos reais.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+            <a href="/" id="footer-logo">Blog do Denis</a>
+            <ul id="footer-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre/">Sobre</a></li>
+                <li><a href="/contato/">Contato</a></li>
+            </ul>
+            <ul id="social-medias">
+                <div>
+                    <a href="https://www.instagram.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-instagram"></i>
+                        <p class="social-media-item-text">Instagram</p>
+                    </a>    
+                </div>
+                <div>
+                    <a href="https://www.x.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <p class="social-media-item-text">Twitter</p>
+                    </a>    
+                </div>
+                <div>
+                    <a href="https://www.facebook.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <p class="social-media-item-text">Facebook</p>
+                    </a>    
+                </div>
+            </ul>
+        </nav>
+
+        <div>
+            <h4>@ 2026 Blog do Denis</h4>
+        </div>
+    </footer>
+</body>
+</html>

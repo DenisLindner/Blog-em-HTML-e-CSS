@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLID</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header id="navbar">
+        <nav>
+            <div id="logo-menu">
+                <a href="/" id="simbol">&lt;/&gt;</a>
+                <a href="/" id="text">Blog do Denis</a>
+            </div>
+            <ul id="menu-desktop">
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre/">Sobre</a></li>
+                <li><a href="/contato/">Contato</a></li>
+            </ul>
+            <i class="fa-solid fa-bars fa-2x" id="menu-mobile"></i>
+        </nav>
+    </header>
+
+    <main class="container">
+        <header id="header-post">
+            <h1>SOLID: Princípios Fundamentais para Construção de Software Sustentável</h1>
+            <p>Denis Lindner</p>
+            <time datetime="2025/12/25" id="date-desktop">25 de Dezembro de 2025</time>
+            <time datetime="2025/12/25" id="date-mobile">25/12/2025</time>
+        </header>
+
+        <section class="post-content">
+            <div>
+                <p>Em projetos de software que crescem ao longo do tempo, a dificuldade raramente está em fazer algo funcionar pela primeira vez. O verdadeiro desafio surge quando o sistema precisa evoluir, incorporar novas funcionalidades, corrigir comportamentos inesperados e se adaptar a mudanças constantes no negócio. É nesse cenário que os princípios SOLID se tornam essenciais. Eles não são regras rígidas, mas diretrizes que ajudam a construir código mais organizado, coeso, flexível e sustentável.</p>
+            </div>
+    
+            <div>
+                <p>O termo SOLID é um acrônimo para cinco princípios de design orientado a objetos: Single Responsibility Principle, Open/Closed Principle, Liskov Substitution Principle, Interface Segregation Principle e Dependency Inversion Principle. Esses conceitos foram consolidados por Robert C. Martin e se tornaram referência em engenharia de software moderna, especialmente em aplicações orientadas a objetos e arquiteturas mais estruturadas.</p>
+            </div>
+    
+            <div>
+                <p>O primeiro princípio, Single Responsibility Principle (SRP), estabelece que uma classe deve ter apenas um motivo para mudar. Em outras palavras, cada componente do sistema deve possuir uma única responsabilidade clara. Quando uma classe acumula múltiplas responsabilidades — como validar dados, persistir informações e enviar notificações ao mesmo tempo — ela se torna mais difícil de manter e testar. Ao separar responsabilidades, o sistema ganha modularidade e reduz o risco de alterações causarem efeitos colaterais inesperados.</p>
+            </div>
+    
+            <div>
+                <p>O segundo princípio, Open/Closed Principle (OCP), afirma que entidades de software devem estar abertas para extensão, mas fechadas para modificação. Isso significa que novas funcionalidades devem ser adicionadas por meio de extensão do comportamento existente, e não por alteração direta do código já consolidado. Esse princípio incentiva o uso de abstrações, herança e composição, permitindo que o sistema evolua sem comprometer sua estabilidade. Em ambientes corporativos, onde mudanças são frequentes, esse princípio reduz o risco de regressões.</p>
+            </div>
+    
+            <div>
+                <p>O terceiro princípio, Liskov Substitution Principle (LSP), trata da consistência em hierarquias de herança. Ele determina que objetos de uma classe derivada devem poder substituir objetos da classe base sem alterar o comportamento esperado do programa. Quando esse princípio é violado, surgem comportamentos inesperados e inconsistências lógicas. O LSP reforça a importância de projetar abstrações corretas e evitar heranças forçadas apenas para reaproveitamento de código.</p>
+            </div>
+    
+            <div>
+                <p>O quarto princípio, Interface Segregation Principle (ISP), propõe que clientes não devem ser obrigados a depender de métodos que não utilizam. Em vez de criar interfaces grandes e genéricas, é preferível dividir contratos em interfaces menores e específicas. Isso reduz acoplamento desnecessário e torna o sistema mais flexível. Interfaces muito amplas tendem a gerar implementações incompletas ou métodos vazios, o que indica um design mal estruturado.</p>
+            </div>
+    
+            <div>
+                <p>O quinto princípio, Dependency Inversion Principle (DIP), estabelece que módulos de alto nível não devem depender de módulos de baixo nível; ambos devem depender de abstrações. Além disso, abstrações não devem depender de detalhes, mas detalhes devem depender de abstrações. Esse princípio é fundamental para a criação de sistemas desacoplados. Ele viabiliza práticas como injeção de dependência e facilita testes automatizados, pois permite substituir implementações concretas por versões simuladas ou alternativas.</p>
+            </div>
+    
+            <div>
+                <p>Aplicar SOLID não significa simplesmente seguir uma checklist. O valor real está na mentalidade de design orientado à clareza e à manutenção de longo prazo. Muitos problemas em sistemas complexos surgem do acoplamento excessivo, da falta de coesão e da ausência de abstrações bem definidas. Os princípios SOLID oferecem uma base conceitual para evitar esses problemas antes que eles se tornem estruturais.</p>
+            </div>
+    
+            <div>
+                <p>Entretanto, é importante destacar que aplicar SOLID de maneira dogmática pode gerar excesso de abstrações e complexidade desnecessária, especialmente em sistemas pequenos. O contexto sempre deve orientar as decisões. Em projetos simples, a aplicação integral de todos os princípios pode resultar em mais código do que o necessário. Já em sistemas corporativos de médio e grande porte, ignorar esses princípios costuma gerar dívida técnica significativa ao longo do tempo.</p>
+            </div>
+    
+            <div>
+                <p>Na prática profissional, SOLID se conecta diretamente com padrões arquiteturais mais amplos, como Clean Architecture e Arquitetura Hexagonal. Esses modelos reforçam a separação de responsabilidades, a dependência de abstrações e a organização clara de camadas. Desenvolvedores que dominam SOLID tendem a escrever código mais testável, modular e adaptável a mudanças, características fundamentais em ambientes de desenvolvimento ágil.</p>
+            </div>
+    
+            <div>
+                <p>Mais do que um conjunto de regras, SOLID representa uma forma de pensar sobre design de software. Ele incentiva o desenvolvedor a refletir sobre responsabilidades, dependências e limites entre componentes. Em um cenário onde sistemas evoluem constantemente e equipes crescem, escrever código que outras pessoas consigam entender e modificar com segurança é um diferencial significativo.</p>
+            </div>
+    
+            <div>
+                <p>No final, a principal contribuição dos princípios SOLID é preparar o sistema para o futuro. Software não é estático; ele cresce, muda e se adapta. Projetar com base nesses princípios é investir na longevidade do código e na saúde estrutural do projeto. Em vez de apenas resolver o problema atual, SOLID ajuda a construir uma base sólida para as próximas evoluções do sistema.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+            <a href="/" id="footer-logo">Blog do Denis</a>
+            <ul id="footer-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre/">Sobre</a></li>
+                <li><a href="/contato/">Contato</a></li>
+            </ul>
+            <ul id="social-medias">
+                <div>
+                    <a href="https://www.instagram.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-instagram"></i>
+                        <p class="social-media-item-text">Instagram</p>
+                    </a>    
+                </div>
+                <div>
+                    <a href="https://www.x.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <p class="social-media-item-text">Twitter</p>
+                    </a>    
+                </div>
+                <div>
+                    <a href="https://www.facebook.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <p class="social-media-item-text">Facebook</p>
+                    </a>    
+                </div>
+            </ul>
+        </nav>
+
+        <div>
+            <h4>@ 2026 Blog do Denis</h4>
+        </div>
+    </footer>
+</body>
+</html>

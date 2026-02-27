@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header id="navbar">
+        <nav>
+            <div id="logo-menu">
+                <a href="/" id="simbol">&lt;/&gt;</a>
+                <a href="/" id="text">Blog do Denis</a>
+            </div>
+            <ul id="menu-desktop">
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre/">Sobre</a></li>
+                <li><a href="/contato/">Contato</a></li>
+            </ul>
+            <i class="fa-solid fa-bars fa-2x" id="menu-mobile"></i>
+        </nav>
+    </header>
+
+    <main class="container" id="contact-main">
+        <header>
+            <h1>Entrar em Contato</h1>
+        </header>
+
+        <section id="contact-content">
+            <form action="#" method="post" id="contact-form">
+                <div>
+                    <p>Nome:</p>
+                    <input type="text" name="name" id="name" placeholder="Insira o seu nome" required>
+                </div>
+                <div>
+                    <p>Email:</p>
+                    <input type="email" name="email" id="email" placeholder="Insira o seu email" required>
+                </div>
+                <div>
+                    <p>Mensagem:</p>
+                    <textarea name="message" id="message" placeholder="Insira a sua mensagem" rows="4" required></textarea>
+                </div>
+            </form>
+            <div>
+                <button type="submit" form="contact-form" id="form-btn">Enviar</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+            <a href="/" id="footer-logo">Blog do Denis</a>
+            <ul id="footer-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/sobre/">Sobre</a></li>
+                <li><a href="/contato/">Contato</a></li>
+            </ul>
+            <ul id="social-medias">
+                <div>
+                    <a href="https://www.instagram.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-instagram"></i>
+                        <p class="social-media-item-text">Instagram</p>
+                    </a>    
+                </div>
+                <div>
+                    <a href="https://www.x.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <p class="social-media-item-text">Twitter</p>
+                    </a>    
+                </div>
+                <div>
+                    <a href="https://www.facebook.com/" target="_blank" class="social-media-item">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <p class="social-media-item-text">Facebook</p>
+                    </a>    
+                </div>
+            </ul>
+        </nav>
+
+        <div>
+            <h4>@ 2026 Blog do Denis</h4>
+        </div>
+    </footer>
+</body>
+</html>
